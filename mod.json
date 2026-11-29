@@ -1,0 +1,59 @@
+{
+	"geode": "6.1.0",
+	"gd": {
+		"win": "*",
+		"android": "*",
+		"mac": "*",
+		"ios": "*"
+	},
+	"id": "count.frame-counter",
+	"name": "Frame Count",
+	"version": "v1.0.0",
+	"developer": "Count",
+	"description": "On-screen frame counter with a Count button in the pause menu.",
+	"tags": ["utility", "gameplay"],
+	"settings": {
+		"show-counter": {
+			"type": "bool",
+			"name": "Show Counter",
+			"description": "Show the frame counter while playing.",
+			"default": true
+		},
+		"position": {
+			"type": "string",
+			"name": "Position",
+			"description": "Which corner of the screen the counter sits in.",
+			"default": "Bottom Left",
+			"one-of": ["Top Left", "Top Right", "Bottom Left", "Bottom Right"]
+		},
+		"scale": {
+			"type": "float",
+			"name": "Size",
+			"description": "How big the counter text is.",
+			"default": 0.45,
+			"min": 0.2,
+			"max": 1.0,
+			"control": {
+				"slider": true,
+				"slider-step": 0.05
+			}
+		},
+		"opacity": {
+			"type": "int",
+			"name": "Opacity",
+			"description": "How see-through the counter is (0 = invisible, 255 = solid).",
+			"default": 200,
+			"min": 0,
+			"max": 255,
+			"control": {
+				"slider": true
+			}
+		},
+		"show-time": {
+			"type": "bool",
+			"name": "Show Time",
+			"description": "Also show the attempt time in seconds next to the frame number.",
+			"default": false
+		}
+	}
+}
